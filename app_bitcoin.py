@@ -67,7 +67,7 @@ st.markdown("Bitcoin Analysis through Support Detection, Breakout Structures, an
 #)
 ticker = st.sidebar.selectbox(
     "Ticker",
-    ["BTC-USD", "GOOGL", "GMEXICOB.MX","NVDA","SOFI", "CHDRAUIB.MX","GENTERA.MX", "NVDAB-USD", "QBTS", "SPY"],
+    ["BTC-USD", "GOOGL", "GMEXICOB.MX","NVDA","SOFI", "CHDRAUIB.MX","GENTERA.MX", "NVDAB-USD", "QBTS", "SPY", "QQQ"],
     index=0
 )
 periodo = st.sidebar.selectbox(
