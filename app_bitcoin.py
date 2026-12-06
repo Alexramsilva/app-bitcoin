@@ -736,7 +736,7 @@ st.subheader("Volatilidad GARCH(1,1)")
 # Descarga
 #====================================
 
-ticker = "BTC-USD"
+# ticker = "BTC-USD"
 
 data = yf.download(
     ticker,
